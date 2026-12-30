@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+   <style>
+    .card{
+         text-align: center;
+            position: relative;
+            top: 100px;
+            left: 300px;
+            width: 250px;
+            background-color:rgb(155, 142, 142);
+            padding: 15px;
+    }
+    .card img{
+    width: 100%;
+    height:180px;
+    }
+    .sale{
+        background-color: bisque;
+        color:black;
+        padding: 8px;
+        position: absolute;
+        top: 10px;
+        left: 90px;
+        font-weight:bold;
+        animation: attract 1.5s ease infinite;
+        border-radius: 50%;
+    }
+    @keyframes attract{
+       0%{transform: scale(1);}
+       50%{transform: scale(1.2);}
+       100%{transform: scaleX(1);}
+    }
+    .chat{
+        position: fixed;
+        bottom: 20px;
+        right: 20px;
+        background-color: black;
+        color:azure;
+        padding: 15px;
+        border-radius:  15px; ;
+        font-weight: bold;
+        animation: slide 1.5s ease infinite ;
+    }
+    @keyframes slide{
+        0%{
+            transform: translateX(0px);
+        }
+        50%{
+            transform: translateX(-100px) ;
+        }
+        100%{
+            transform: translateX(0px);
+        }
+    }
+   </style>
+</head>
+<body>
+    <div style="height:2000px">
+        <div class="card">
+          <span class="sale">SALE 30%</span>
+          <img src="https://cdn.pixabay.com/photo/2014/09/24/14/29/macbook-459196_1280.jpg" alt="laptop">
+          <h3>HP Laptop</h3>
+          <button class="chat">chat now</button>
+        </div>
+    </div>
+</body>
+</html>

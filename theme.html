@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CSS Theme Switcher</title>
+
+    <style>
+
+        /* Light Theme */
+        :root {
+            --bg-color: white;
+            --text-color: black;
+            --card-color: lightblue;
+        }
+
+        /* Dark Theme */
+        body:has(#theme:checked) {
+            --bg-color: #222;
+            --text-color: white;
+            --card-color: #676464;
+        }
+
+        /* Common Styling */
+        body {
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            font-family: Arial;
+            padding: 30px;
+        }
+
+        .card {
+            background-color: var(--card-color);
+            padding: 30px;
+            border-radius: 10px;
+            margin-top: 20px;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <h1>My Website</h1>
+
+    <label>
+        <input type="checkbox" id="theme">
+        Change Theme
+    </label>
+
+    <div class="card">
+        <h2>Welcome Students!</h2>
+        <p>Learn CSS Variables.</p>
+    </div>
+
+</body>
+</html>

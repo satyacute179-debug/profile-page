@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div>
+        <h1>Calculator</h1>
+        <input type="number" id="value1" placeholder="Enter value" required>
+        <input type="number" id="value2" placeholder="Enter value" required>
+        <br><br>
+
+        <button type="button" id="add" onclick="add()">+</button>
+        <button type="button" id="sub" onclick="diff()">-</button>
+        <button type="button" id="mul" onclick="prod()">*</button>
+        <button type="button" id="div" onclick="div()">/</button>
+        <h3 id="result"></h3>
+    </div>
+       <script>
+            const resultElement = document.getElementById("result");
+            const input1 = document.getElementById("value1");
+            const input2 = document.getElementById("value2");
+
+            
+            const add=()=>{
+                let a = Number(input1.value);
+               let b = Number(input2.value);
+
+                let res=a+b;
+                resultElement.textContent = res;
+            }
+            const diff=()=>{
+               let a = Number(input1.value);
+               let b = Number(input2.value);
+
+                let res=a-b;
+                resultElement.textContent = res;
+            }
+            const prod=()=>{
+               let a = Number(input1.value);
+               let b = Number(input2.value);
+
+                let res=a*b;
+                resultElement.textContent = res;
+            }
+            const div=()=>{
+               let a = Number(input1.value);
+               let b = Number(input2.value);
+
+                let res=a/b;
+                resultElement.textContent = res;
+            }
+        </script>
+</body>
+</html>

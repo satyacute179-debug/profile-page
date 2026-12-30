@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html >
+<head>
+    <title>Fetching DummyJson Products</title>
+</head>
+<body>
+    <h1>Eshop</h1>
+    
+        
+    
+    <script>
+        fetch("https://dummyjson.com/products")
+        .then(function (response){
+            console.log(response);
+            return response.json();
+        })
+        .then(function(data){
+            console.log(data);
+            for(let i=0;i<=29;i++){
+
+            let thumbnail = data.products[i].thumbnail;
+            let  title  = data.products[i].title;
+            let price = data.products[i].price;
+
+            // div element
+            let divElement = document.createElement("div");
+
+               divElement.style.backgroundColor = "lightblue";
+               divElement.style.borderRadius = "20px";
+               divElement.style.width = "200px";
+               divElement.style.height = "300px";
+               divElement.style.marginBottom ="15px";
+               divElement.style.padding ="5px";
+               document.body.appendChild(divElement);
+             //img element
+                 let imgElement = document.createElement("img");
+                 imgElement.src = thumbnail;
+                   imgElement.style.height = "150px";
+                  imgElement.style.width = "150px";                   
+                  divElement.appendChild(imgElement);
+
+                 //h3 element
+     
+                let titleh3Element = document.createElement("h3");
+                titleh3Element.textContent = title;
+                 divElement.appendChild(titleh3Element);
+
+                 //h2 element
+
+                let priceh2Element = document.createElement("h2");
+                 priceh2Element.textContent = price;
+                 divElement.appendChild(priceh2Element);
+  
+            }
+
+        })
+        .catch(function(error) {
+            console.log(error);
+        });
+
+    </script>
+</body>
+</html>

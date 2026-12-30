@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+     <h1>Food Blog</h1>
+     <script>
+        fetch("https://dummyjson.com/recipes")
+        .then(function(response){
+            console.log(response);
+            return response.json();
+        })
+        .then(function(data){
+            console.log(data);
+            for(let i=0;i<=29;i++){
+                let image = data.recipes[i].image;
+                let name = data.recipes[i].name;
+                let servings = data.recipes[i].servings;
+
+                //create div element
+                let divElement = document.createElement("div");             
+                 document.body.appendChild(divElement);
+
+                 let imgElement = document.createElement("img");
+                 imgElement.src = image;
+                  imgElement.style.height = "150px";
+                  imgElement.style.width = "150px";     
+                 divElement.appendChild(imgElement);
+
+                  //h3 element
+     
+                let titleElement = document.createElement("h3");
+                 titleElement.textContent = name;
+                 divElement.appendChild(titleElement);
+
+                 let servingsElement = document.createElement("p");
+                 servingsElement.innerHTML = "Servings for: " +servings;
+                 divElement.appendChild(servingsElement);
+             }
+
+        })
+        .catch(function(error){
+            console.log(error);
+        })
+     </script>
+</body>
+</html>

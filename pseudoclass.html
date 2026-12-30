@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>pseudo class</title>
+    <style>
+        h1:hover{
+            color: azure;
+            background-color: black;
+           
+        }
+        h1:active{
+            color: rgb(56, 56, 217);
+            background-color: azure;
+        }
+        button:hover{
+            color:azure;
+            background-color: black;
+            box-shadow: 5px 5px 5px rgb(80, 80, 80);
+            transform: scale(1.2);
+        }
+        button:active{
+            color: rgb(56, 56, 217);
+            background-color: azure;
+           transform: translateY(-10px) ;
+        }
+        #google:hover{
+            color:white;
+            background-color: rgb(26, 120, 120);
+        }
+        #google:visited{
+            color:black;
+        }
+        #youtube:visited{
+            color:rgb(127, 67, 182);
+        }
+        input:focus{
+            border: 2px solid white;
+            background-color: black;
+            border-radius: 50px;
+            transform:scale(1.2);
+        }
+        div li:first-child{
+           color:blue;
+        }
+        div li:nth-child(2){
+            color:red;
+        }
+        div li:last-child{
+            color: green;
+        }
+        .checkbox:checked{
+            transform:scale(2.2);
+        }
+    </style>
+</head>
+<body style="background-color: lightblue; text-align: center;">
+    <h1>This is a heading</h1>
+    <button>Click me</button>
+    <br><br>
+    <a id="google" href="https://google.com">Google</a>
+    <a id="youtube" href="https://Youtube.com">Youtube</a>
+    <br><br>
+    <input type="text">
+    <br><br>
+     <div>
+        <li>hover on the heading to change its color and background colour.</li>
+        <li>hover on the button to change its colour and background colour.</li>
+        <li>click on the button to see the active state.</li>
+        <li>click on the button to see the active state.</li>
+        <li>focus on the input field to see the focus state.</li>
+     </div>
+     <br><br>
+     <input class="checkbox"type="checkbox" label="selected">
+</body>
+</html>
