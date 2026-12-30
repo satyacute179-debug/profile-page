@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Profile</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #f2f6fa;
+            color: #263746;
+        }
+
+        /* SIDEBAR */
+        .sidebar {
+            width: 245px;
+            height: 100vh;
+            position: fixed;
+            top: 0;
+            left: 0;
+            background-color: #154360;
+            color: white;
+            text-align: center;
+            padding-top: 20px;
+            box-sizing: border-box;
+            overflow-y: auto;
+        }
+
+        .sidebar img {
+            width: 115px;
+            height: 115px;
+            border-radius: 50%;
+            border: 4px solid #85c1e9;
+            margin-bottom: 10px;
+        }
+
+        .sidebar h2 {
+            color: white;
+            font-size: 21px;
+            margin: 8px 0;
+        }
+
+        .sidebar p {
+            color: #d6eaf8;
+            margin: 5px;
+            font-size: 14px;
+        }
+
+        .sidebar hr {
+            width: 75%;
+            border: 1px solid #397da5;
+            margin: 20px auto;
+        }
+
+        .sidebar a {
+            display: block;
+            color: #eaf2f8;
+            text-decoration: none;
+            padding: 11px 15px;
+            text-align: left;
+            margin: 5px 12px;
+            border-radius: 7px;
+            font-size: 14px;
+        }
+
+        .sidebar a:hover {
+            background-color: #2874a6;
+            color: white;
+        }
+
+        /* MAIN CONTENT */
+        .main {
+            margin-left: 265px;
+            padding: 25px;
+        }
+
+        .header {
+            background-color: #dceaf5;
+            padding: 25px;
+            border-radius: 12px;
+            margin-bottom: 25px;
+            text-align: center;
+        }
+
+        .header h1 {
+            color: #154360;
+            margin-bottom: 8px;
+        }
+
+        .header p {
+            color: #526575;
+        }
+
+        .section {
+            background-color: white;
+            padding: 22px;
+            margin-bottom: 20px;
+            border-radius: 10px;
+            border-left: 5px solid #2874a6;
+            box-shadow: 0 2px 7px rgba(0, 0, 0, 0.08);
+        }
+
+        .section h2 {
+            color: #154360;
+            margin-top: 0;
+            border-bottom: 1px solid #dce5ec;
+            padding-bottom: 10px;
+        }
+
+        .section p {
+            line-height: 1.6;
+        }
+
+        /* EDUCATION TABLE */
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 12px;
+        }
+
+        th, td {
+            border: 1px solid #cbd8e2;
+            padding: 12px;
+            text-align: left;
+        }
+
+        th {
+            background-color: #dceaf5;
+            color: #154360;
+        }
+
+        /* SKILLS */
+        .skills {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+        }
+
+        .skill {
+            background-color: #e8f2f8;
+            color: #154360;
+            padding: 10px 18px;
+            border-radius: 6px;
+        }
+
+        /* PROJECTS */
+        .projects {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        .project {
+            background-color: #f2f6fa;
+            padding: 15px;
+            border-radius: 8px;
+            flex: 1;
+            min-width: 200px;
+        }
+
+        .project h3 {
+            color: #2874a6;
+            margin-top: 0;
+        }
+
+        /* HOBBIES */
+        .hobbies {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+        }
+
+        .hobby {
+            background-color: #e8f2f8;
+            padding: 12px 20px;
+            border-radius: 6px;
+        }
+
+        /* STRENGTHS */
+        .strength {
+            display: inline-block;
+            background-color: #e8f2f8;
+            color: #154360;
+            padding: 9px 15px;
+            margin: 5px;
+            border-radius: 6px;
+        }
+
+        /* CONTACT */
+        .section a {
+            color: #2874a6;
+            text-decoration: none;
+        }
+
+        .section a:hover {
+            text-decoration: underline;
+        }
+
+        .footer {
+            text-align: center;
+            padding: 15px;
+            color: #526575;
+        }
+
+        /* RESPONSIVE DESIGN */
+        @media screen and (max-width: 700px) {
+            .sidebar {
+                width: 100%;
+                height: auto;
+                position: relative;
+                padding-bottom: 15px;
+            }
+
+            .sidebar a {
+                text-align: center;
+            }
+
+            .main {
+                margin-left: 0;
+                padding: 15px;
+            }
+
+            .skills, .projects, .hobbies {
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="sidebar">
+
+        <img src="https://cdn.pixabay.com/photo/2023/12/09/10/10/woman-8439003_1280.png" alt="Profile Photo">
+
+        <h2>Satya</h2>
+        <p>B.Tech Student</p>
+        <p>Branch : CSE</p>
+
+        <hr>
+
+        <a href="#about">About Me</a>
+        <a href="#education">Education</a>
+        <a href="#technical">Technical Skills</a>
+        <a href="#programming">Programming Languages</a>
+        <a href="#projects">Academic Projects</a>
+        <a href="#hobbies">Hobbies</a>
+        <a href="#strengths">Strengths</a>
+        <a href="#languages">Languages Known</a>
+        <a href="#interests">My Interests</a>
+        <a href="#contact">Contact Information</a>
+
+    </div>
+
+    <div class="main">
+
+        <div class="header">
+            <h1>Welcome to My Profile</h1>
+            <p> about me, my education and my interests.</p>
+        </div>
+
+        <div class="section" id="about">
+            <h2>1. About Me</h2>
+            <p>
+                Hello! I am a B.Tech student currently interested in learning new
+                things and improving my personality.I enjoy
+                exploring new ideas and learning them without feeling them as a burden .
+            </p>
+        </div>
+
+        <div class="section" id="education">
+            <h2>2. Education</h2>
+
+            <table>
+                <tr>
+                    <th>Qualification</th>
+                    <th>Institution</th>
+                    <th>Year</th>
+                </tr>
+
+                <tr>
+                    <td>B.Tech</td>
+                    <td>kl university</td>
+                    <td>2026 - Present</td>
+                </tr>
+
+                <tr>
+                    <td>Intermediate</td>
+                    <td>Sri chaitanya</td>
+                    <td>2024 - 2026</td>
+                </tr>
+
+                <tr>
+                    <td>Schooling</td>
+                    <td>chanakya olympiad</td>
+                    <td>2024</td>
+                </tr>
+            </table>
+        </div>
+
+        <div class="section" id="technical">
+            <h2>3. Technical Skills</h2>
+
+            <div class="skills">
+                <div class="skill"><a href="p1.html">HTML</a></div>
+               <div class="skill"><a href="p2.html">css</a></div>
+               <div class="skill"><a href="p3.html">JavaScript</a></div>
+            </div>
+        </div>
+
+        <div class="section" id="programming">
+            <h2>4. Programming Languages</h2>
+
+            <ul>
+                <li>Java</li>
+                <li>c++</li>
+                <li>javascript</li>
+            </ul>
+        </div>
+
+        <div class="section" id="projects">
+            <h2>5. Academic Projects</h2>
+
+            <div class="projects">
+
+                <div class="project">
+                    <h3>NETRA Project</h3>
+                    <p>
+                        An academic project focused on displaying information
+                        about a system through a web interface.
+                    </p>
+                </div>
+
+                <div class="project">
+                    <h3>Smartphone-Controlled Inspection Rover</h3>
+                    <p>
+                        An inspection rover project designed to be controlled
+                        using a smartphone and provide distance information
+                        using an ultrasonic sensor.
+                    </p>
+                </div>
+
+            </div>
+        </div>
+
+        <div class="section" id="hobbies">
+            <h2>6. Hobbies</h2>
+
+            <div class="hobbies">
+                <div class="hobby">Listening to Music</div>
+                <div class="hobby">dancing</div>
+                <div class="hobby">painting/ drawing</div>
+                <div class="hobby">trying out new things</div>
+            </div>
+        </div>
+
+        <div class="section" id="strengths">
+            <h2>7. Strengths</h2>
+
+            <div class="strength">Quick Learner</div>
+            <div class="strength">Teamwork</div>
+            <div class="strength">Time Management</div>
+            <div class="strength">Positive Attitude</div>
+        </div>
+
+        <div class="section" id="languages">
+            <h2>8. Languages Known</h2>
+
+            <ul>
+                <li>Telugu</li>
+                <li>Hindi</li>
+                <li>Engkish</li>
+            </ul>
+        </div>
+
+        <div class="section" id="interests">
+            <h2>9. My Interests</h2>
+
+            <p>
+               i am mostly interested in exploring my skills and improving them not only things related to acadamics
+               but also essentisl things for living and entertainment.
+            </p>
+        </div>
+
+        <div class="section" id="contact">
+            <h2>10. Contact Information</h2>
+
+            <p><b>Email:</b>s.nagasatyavani@klh.edu.in</p>
+            <p><b>Phone:</b>9949064463</p>
+            <p><b>Address:</b>Chitrapuri colony ,manikonda,hyderabad</p>
+        </div>
+
+        <div class="footer">
+            <p>© 2026 My Profile Page</p>
+        </div>
+
+    </div>
+
+</body>
+</html>
